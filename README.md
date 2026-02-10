@@ -1,55 +1,57 @@
-# Discord to Telegram Forwarder (Python)
+# Discord → Telegram Message Forwarder (Premium)
 
-A lightweight bridge that forwards messages from selected Discord channels to Telegram chats using **discord.py** and the **Telegram Bot API**.
+A professional-grade Discord to Telegram forwarding system designed for communities, alerting workflows, and business automation.
 
-Designed for server notifications, community announcements, alerts, and cross-platform message relays.
+This project provides a reliable bridge between Discord channels and Telegram chats, allowing real-time message relays, filtering, and structured notifications.
 
----
-
-## ✅ Features
-
-- Forward Discord messages to Telegram in real-time
-- Channel allowlist (only forward from selected channels)
-- User/role filters (optional)
-- Message formatting (author, channel, timestamp)
-- Attachment support (optional: send file links)
-- Mentions handling (optional: strip/convert)
-- Reliable reconnect + basic retry logic
-- Runs on VPS (systemd/Docker friendly)
+⚠️ **This is a premium/private solution and is not released as a free open-source package.**
 
 ---
 
-## 🧰 Tech Stack
+## 🚀 What This System Can Do
 
-- Python 3.10+
-- discord.py
-- Telegram Bot API (via `python-telegram-bot` or simple HTTP requests)
-- .env-based credential management
-
----
-
-## 🔐 Requirements
-
-### Discord
-- Create a Discord application + bot
-- Enable intents in the Discord Developer Portal:
-  - **Message Content Intent** (only if you need message text)
-  - **Server Members Intent** (only if you need role filtering)
-
-### Telegram
-- Create a Telegram bot via **@BotFather**
-- Get:
-  - `TELEGRAM_BOT_TOKEN`
-  - `TELEGRAM_CHAT_ID` (or channel ID)
+- Forward messages from selected Discord channels to Telegram
+- Real-time alerts (announcements, monitoring, trading, ops, support)
+- Keyword-based forwarding (only important messages)
+- Multi-channel → multi-chat routing
+- Clean formatting (author, channel name, timestamps)
+- Attachment + embed support
+- VPS-ready deployment (Ubuntu + Docker supported)
+- Fully customizable for your server/business needs
 
 ---
 
-## ⚙️ Setup
+## 🎥 Demo
 
-### 1) Install
-```bash
-git clone https://github.com/<your-username>/discord-to-telegram-forwarder.git
-cd discord-to-telegram-forwarder
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+A live demo can be provided upon request.
+
+---
+
+## 🔒 Access & Licensing
+
+This repository is intended as a **portfolio showcase**.
+
+The full production version is available only through:
+
+✅ Private delivery  
+✅ Custom setup  
+✅ Paid licensing/support  
+
+---
+
+## 📬 Contact to Purchase or Request Setup
+
+If you want this bot for your Discord server or business workflow, contact me directly:
+
+- **Discord:** `yuzz_90`  
+- **WhatsApp:** `+1 480-919-4364`
+
+---
+
+## 👤 Developer
+
+Built by **Yusuf**  
+Python Backend Developer | Automation Engineer  
+Specialized in Discord systems, bots, and workflow automation.
+
+---
